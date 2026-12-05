@@ -1,9 +1,0 @@
-name,type,skills,cost,certificate,eligibility,college,official_link,last_verified
-SAMPLE: Python course,Course,Python;Data Analysis,Free (sample),Yes (sample),Sample eligibility,All (sample),https://example.com/python,
-SAMPLE: Spreadsheet tool,Software,Excel;Microsoft Office,Free (sample),No (sample),Sample eligibility,All (sample),https://example.com/excel,
-SAMPLE: SQL tutorial,Tutorial,SQL;Database Management,Free (sample),No (sample),Sample eligibility,All (sample),https://example.com/sql,
-SAMPLE: Cybersecurity basics,Course,Cybersecurity;Networking,Free (sample),Yes (sample),Sample eligibility,All (sample),https://example.com/security,
-SAMPLE: Drafting software,Software,AutoCAD;Engineering Design,Free (sample),No (sample),Sample eligibility,All (sample),https://example.com/cad,
-SAMPLE: Project management course,Course,Project Management;Budgeting/Finance,Free (sample),Yes (sample),Sample eligibility,All (sample),https://example.com/pm,
-SAMPLE: Public health training,Course,Public Health;Environmental Science;Research,Free (sample),Yes (sample),Sample eligibility,All (sample),https://example.com/health,
-SAMPLE: Writing workshop,Workshop,Writing;Communication;Presentation,Free (sample),No (sample),Sample eligibility,All (sample),https://example.com/writing,
