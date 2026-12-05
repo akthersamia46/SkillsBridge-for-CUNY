@@ -1,0 +1,30 @@
+name,type,skills,cost,certificate,eligibility,college,official_link,last_verified
+Microsoft Office 365,Software,Microsoft Office;Excel,free,No,Current registered students,City College,https://www.ccny.cuny.edu/it/software_stu,2026-12-05
+MATLAB,Software,TO CONFIRM,TO CONFIRM,No,Current registered students,City College,https://www.ccny.cuny.edu/it/software_stu,
+IBM SPSS,Software,Statistics;Data Analysis,TO CONFIRM,No,TO CONFIRM,City College,https://www.ccny.cuny.edu/it/software_stu,
+SAS,Software,Statistics;Data Analysis,TO CONFIRM,No,TO CONFIRM,City College,https://www.ccny.cuny.edu/it/software_stu,
+Wolfram Mathematica,Software,TO CONFIRM,TO CONFIRM,No,TO CONFIRM,City College,https://www.ccny.cuny.edu/it/software_stu,
+LibreOffice,Software,TO CONFIRM,Free,No,TO CONFIRM,TO CONFIRM,https://www.ccny.cuny.edu/it/software_stu,
+CUNY Upskilling,Training,Data Analysis;Software Development,Free,yes,all,All CUNY,https://www.cuny.edu/about/administration/offices/ocip/students/upskilling/,2026-12-05
+Coursera through CUNY and NYS Department of Labor,Courses,Java;JavaScript;Excel;HTML/CSS;Data Analysis;Statistics;Data Visualization;Database Management,Free,yes,current students,All CUNY,https://www.cuny.edu/about/administration/offices/ocip/students/upskilling/,2026-12-05
+The Forage (via Kingsborough),Virtual experience,TO CONFIRM,Free,TO CONFIRM,Kingsborough students,Kingsborough,https://www.kbcc.cuny.edu/career/upskilling.html,
+GitHub Student Developer Pack,Software bundle,Software Development,Mostly free offers,yes,13+,ALL CUNY,https://education.github.com/pack,2026-12-05
+Azure for Students,Software,Cloud Computing,"Free ($100 credit, 12 months)",TO CONFIRM,Full-time university students,TO CONFIRM,https://azure.microsoft.com/en-us/free/students,
+AWS Educate,Courses,Cloud Computing;Networking;Database Management,Free,Digital badges,Anyone 13+,TO CONFIRM,https://aws.amazon.com/education/awseducate/,
+Microsoft Learn Training,Courses,TO CONFIRM,TO CONFIRM,TO CONFIRM,TO CONFIRM,TO CONFIRM,https://learn.microsoft.com/en-us/training/,
+MIT OpenCourseWare,Courses,TO CONFIRM,Free,TO CONFIRM,TO CONFIRM,TO CONFIRM,https://ocw.mit.edu/,
+IBM SkillsBuild for University Students,Courses,Machine Learning/AI,Free,Shareable credentials,University students (TO CONFIRM),TO CONFIRM,https://skillsbuild.org/college-students,
+Cisco Networking Basics,Course,Networking,Free,TO CONFIRM,TO CONFIRM,TO CONFIRM,https://www.netacad.com/courses/networking-basics,
+Cisco Introduction to Cybersecurity,Course,Cybersecurity,Free,TO CONFIRM,TO CONFIRM,TO CONFIRM,https://www.netacad.com/courses/introduction-to-cybersecurity,
+Kaggle Learn,Tutorials,Python;Data Visualization,TO CONFIRM,TO CONFIRM,TO CONFIRM,TO CONFIRM,https://www.kaggle.com/learn,
+Esri Training,Training,GIS,Some free events (TO CONFIRM),Paid status of certification TO CONFIRM,TO CONFIRM,TO CONFIRM,https://www.esri.com/training/,
+OpenLearn: Effective communication in the workplace,Course,Communication;Writing,Free,Statement of Participation and digital badge,Anyone; free account (13+) to earn the statement,All (not college-specific),https://www.open.edu/openlearn/money-business/effective-communication-the-workplace/content-section-0,
+OpenLearn: Working in groups and teams,Course,Teamwork,Free,Statement of Participation,Anyone; free account (13+) to earn the statement,All (not college-specific),https://www.open.edu/openlearn/money-business/leadership-management/working-groups-and-teams/content-section-0,
+OpenLearn: Talk the talk,Course,Presentation,Free,Statement of Participation,Anyone; free account (13+) to earn the statement,All (not college-specific),https://www.open.edu/openlearn/education-development/talk-the-talk/content-section-overview,
+"OpenLearn: Project management, the start of the project journey",Course,Project Management,Free,Statement of Participation,Anyone; free account (13+) to earn the statement,All (not college-specific),https://www.open.edu/openlearn/money-business/leadership-management/project-management-the-start-the-project-journey/content-section-overview,
+"OpenLearn: Introducing the environment, ecology and ecosystems",Course,Environmental Science,Free,Statement of Participation,Anyone; free account (13+) to earn the statement,All (not college-specific),https://www.open.edu/openlearn/nature-environment/environmental-studies/introducing-the-environment-ecology-and-ecosystems,
+OpenLearn: Health and safety in the laboratory and field,Course,Laboratory Skills,Free,Statement of Participation,Anyone; free account (13+) to earn the statement,All (not college-specific),https://www.open.edu/openlearn/science-maths-technology/health-and-safety-the-laboratory-and-field/content-section-overview,
+Microsoft Learn: Write your first code using C#,Course,C#/.NET,TO CONFIRM,TO CONFIRM,TO CONFIRM,All (not college-specific),https://learn.microsoft.com/en-us/training/paths/get-started-c-sharp-part-1/,
+CDC: Introduction to Public Health,Course,Public Health,TO CONFIRM,TO CONFIRM,TO CONFIRM,All (not college-specific),https://cdc.gov/training-publichealth101/php/training/introduction-to-public-health.html,
+OpenLearn: Learning how to learn,Course,Organization,Free,Statement of Participation,Anyone; free account (13+) to earn the statement,All (not college-specific),https://www.open.edu/openlearn/education-development/learning-how-learn/content-section-0,
+Cisco Computer Hardware Basics,Course,Technical Support,TO CONFIRM,TO CONFIRM,TO CONFIRM,All (not college-specific),https://www.netacad.com/courses/computer-hardware-basics,

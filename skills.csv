@@ -1,0 +1,40 @@
+skill,category,pattern
+Python,Programming,\bpython\b
+R,Programming,"\bR programming\b|\bR,|\bRStudio\b|(?-i:\b(?:SAS|Python|SQL|Stata),? (?:and |or )?R\b)"
+SQL,Programming,\bsql\b
+Java,Programming,\bjava\b
+JavaScript,Programming,\bjavascript\b|\bnode\.js\b|\breact(?:\.js|js)\b
+C#/.NET,Programming,\bc#|(?<![\w])\.net\b
+HTML/CSS,Web,\bhtml5?\b|\bcss3?\b
+Excel,Data,\bexcel\b(?! (?:in|at|as)\b)
+Data Analysis,Data,\bdata analy(?:sis|tics|ze|zing)\b|\banaly(?:ze|zing|sis of) data\b
+Statistics,Data,\bstatistic(?:s|al)\b
+Data Visualization,Data,\bdata visuali[sz]ation\b|\btableau\b|\bpower ?bi\b|\bdashboards?\b
+Database Management,Data,\bdatabase (?:management|administration|design|development)\b|\b(?:manag|maintain|design|develop|build|quer)\w* (?:\w+ )?databases?\b|\brelational databases?\b
+GIS,Data,\bgis\b|\barcgis\b|\bgeographic information system
+Machine Learning/AI,Data,\bmachine learning\b|\bartificial intelligence\b
+Cybersecurity,IT,\bcyber ?security\b|\binformation security\b
+Networking,IT,\bnetwork (?:administration|engineering|infrastructure|security)\b|\bTCP/IP\b|\bfirewalls?\b|\brouters?\b
+Cloud Computing,IT,\bcloud (?:computing|platform|services|infrastructure|environment)|\bAWS\b|\bazure\b
+Technical Support,IT,\btechnical support\b|\bhelp ?desk\b
+Linux/Unix,IT,\blinux\b|\bunix\b
+Software Development,IT,\bsoftware (?:development|engineering)\b|\bapplication development\b
+AutoCAD,Engineering,\bautocad\b|\bcomputer[- ]aided design\b
+Engineering Design,Engineering,\bengineering design\b|\bdesign drawings\b|\bblueprints?\b
+Construction Management,Engineering,\bconstruction (?:management|projects?|inspection)\b
+Environmental Science,Science,\benvironmental (?:science|sciences|engineering|compliance|review|sampling|assessments?|regulations)\b
+Laboratory Skills,Science,\blaborator(?:y|ies)\b
+Public Health,Science,\bepidemiolog\w*|\b(?:degree|master.?s|experience|background|coursework) (?:in |of )?public health\b|\bpublic health (?:research|practice|surveillance|data|interventions?)\b
+Research,Common,\bresearch\b
+Communication,Common,\bcommunicat(?:e|ion|ions|ing)\b
+Writing,Common,\bwriting\b|\bwritten\b|\breport preparation\b
+Teamwork,Common,\bteam ?work\b|\bcollaborat\w+|\bteam player\b
+Problem Solving,Common,\bproblem[- ]solving\b|\bsolve problems\b
+Organization,Common,\borganizational (?:skills|abilit)|\bmultitask\w*|\bmulti-task\w*
+Time Management,Common,\btime management\b|\bmeet(?:ing)? deadlines\b|\bprioriti[sz]e\b
+Customer Service,Common,\bcustomer service\b
+Project Management,Business,\bproject manag\w+
+Budgeting/Finance,Business,\bbudget(?:s|ing|ary)?\b|\bfinancial analysis\b
+Accounting,Business,\baccounting\b
+Microsoft Office,Common,\bmicrosoft office\b|\bms office\b|\bmicrosoft (?:word|powerpoint|outlook)\b
+Presentation,Common,\bpresentations?\b|\bpowerpoint\b
