@@ -1,0 +1,120 @@
+<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><style>body{margin:0}[hidden]{display:none!important}</style><title>Skills Bridge for CUNY</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&display=swap">
+<style>
+/* centered hero, then single-column sections */
+:root{--bg:#fafafb;--card:#fff;--fg:#141a28;--mute:#475066;--line:#e2e3ea;--accent:#6747b8;--on:#fff;--soft:#efeafa}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#11121a;--card:#1a1c27;--fg:#eef0f6;--mute:#b3b8c9;--line:#2f3243;--accent:#a98ef0;--on:#15101f;--soft:#272140;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#11121a;--card:#1a1c27;--fg:#eef0f6;--mute:#b3b8c9;--line:#2f3243;--accent:#a98ef0;--on:#15101f;--soft:#272140;color-scheme:dark}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--fg);font:16px/1.55 Figtree,system-ui,sans-serif}
+.wrap{max-width:880px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+header{position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);z-index:5}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
+.bar{display:flex;align-items:center;gap:12px;padding-block:10px}
+.logo{display:flex;align-items:center;gap:8px;font-weight:700;font-size:19px;margin-right:auto}
+button,select,input{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.btn{background:var(--accent);color:var(--on);border:1px solid var(--accent);border-radius:7px;padding:11px 18px;font-weight:600}
+.btn.alt{background:var(--card);color:var(--fg);border-color:var(--line)}
+.btn.small{padding:6px 12px;font-size:14px}
+.icon{background:none;border:0;font-size:24px;line-height:1;padding:4px 6px}
+nav{display:grid;border-bottom:1px solid var(--line);padding-bottom:8px}
+nav button{background:none;border:0;text-align:left;padding:10px 0;font-weight:500}
+.hero{text-align:center;padding-block:88px 72px}
+h1{font-size:clamp(2rem,5.6vw,3rem);line-height:1.18;margin:0 0 18px;letter-spacing:-.01em;text-wrap:balance}
+h1 span{display:block;color:var(--accent)}
+.hero p{color:var(--mute);font-size:17px;max-width:540px;margin:0 auto 28px}
+.cta{display:grid;gap:10px;max-width:300px;margin:0 auto 14px}
+.note{color:var(--mute);font-size:13px}
+section{padding-block:40px;border-top:1px solid var(--line);scroll-margin-top:60px}
+h2{font-size:28px;margin:0 0 6px;text-wrap:balance}
+section>p{color:var(--mute);margin:0 0 18px;max-width:65ch}
+.tools{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+.chip{background:var(--card);border:1px solid var(--line);border-radius:99px;padding:7px 14px}
+.chip[aria-pressed="true"]{background:var(--accent);color:var(--on);border-color:var(--accent)}
+.skill{border-bottom:1px solid var(--line)}
+.skill>button{width:100%;background:none;border:0;padding:12px 0;display:grid;grid-template-columns:minmax(0,150px) 1fr 40px;gap:12px;align-items:center;text-align:left}
+.track{height:10px;background:var(--soft);border-radius:9px}.fill{display:block;height:100%;background:var(--accent);border-radius:9px}
+.num{text-align:right;font-variant-numeric:tabular-nums;font-weight:600}
+.more{background:var(--soft);border-radius:8px;padding:12px 14px;margin-bottom:12px}
+a{color:var(--accent);font-weight:600}
+.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
+th,td{text-align:left;padding:10px 12px 10px 0;border-bottom:1px solid var(--line)}
+input,select{background:var(--card);border:1px solid var(--line);border-radius:7px;padding:9px 12px;min-width:0;max-width:100%}
+input{flex:1 1 200px}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;min-width:0}
+.card h3{margin:0 0 4px;font-size:17px}.card p{margin:0 0 6px;color:var(--mute);font-size:14px}
+footer{border-top:1px solid var(--line);padding-block:28px;color:var(--mute);font-size:14px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+<header><div class="wrap">
+ <div class="bar">
+  <span class="logo"><svg width="34" height="22" viewBox="0 0 34 22" aria-hidden="true"><path d="M2 19C8 3 26 3 32 19M2 19h30M10 9v10M17 7v12M24 9v10" fill="none" stroke="var(--accent)" stroke-width="2.5" stroke-linecap="round"/></svg>Skills Bridge</span>
+  <button class="btn small" data-go="skills">Explore</button>
+  <button class="icon" id="menu" aria-expanded="false" aria-controls="nav" aria-label="Menu">☰</button>
+ </div>
+ <nav id="nav" hidden><button data-go="skills">Skills</button><button data-go="roles">Roles and pay</button><button data-go="early">Entry-level jobs</button><button data-go="learn">Learn</button><button data-go="about">About</button></nav>
+</div></header>
+<main class="wrap">
+ <div class="hero">
+  <h1>Find the STEM skills city jobs ask for.<span>Then learn them affordably.</span></h1>
+  <p>Skills Bridge helps CUNY students see which skills appear in New York City government STEM job postings, and where to start learning them.</p>
+  <div class="cta"><button class="btn alt" data-go="early">See entry-level jobs</button><button class="btn" data-go="skills">Explore in-demand skills</button></div>
+ </div>
+ <section id="skills"><h2>In-demand skills</h2><p>Number of postings that mention each skill. A mention may be required or only preferred. Select a skill for details.</p>
+  <div class="tools"><button class="chip" data-mode="all" aria-pressed="true">All STEM jobs (401)</button><button class="chip" data-mode="early" aria-pressed="false">Entry-level and student (31)</button></div>
+  <div id="bars"></div></section>
+ <section id="roles"><h2>Roles and pay</h2><p>Civil service titles with the most openings. Pay is the median salary range of annual-salary postings.</p>
+  <div class="scroll"><table><thead><tr><th>Role</th><th>Openings</th><th>Median annual range</th></tr></thead><tbody id="rt"></tbody></table></div></section>
+ <section id="early"><h2>Entry-level and student jobs</h2><p>Postings in the data file. Some may have closed, so search the Job ID on cityjobs.nyc.gov and check the requirements.</p>
+  <div class="tools"><input id="q" type="search" placeholder="Search title or agency" aria-label="Search title or agency"><select id="lv" aria-label="Career level"><option value="">All levels</option><option>Entry-Level</option><option>Student</option></select><select id="sk" aria-label="Skill"><option value="">Any skill</option></select></div>
+  <p class="note" id="count" aria-live="polite"></p><div class="cards" id="jobs"></div>
+  <p><button class="btn alt small" id="all"></button></p></section>
+ <section id="learn"><h2>Where to learn</h2><p>Free starting points for each skill. Some require student eligibility, run only on set dates, or also sell paid extras.</p><div class="cards" id="res"></div></section>
+ <section id="about"><h2>About the project</h2>
+  <p>Many college students struggle to identify which technical skills employers require and cannot afford expensive courses or certifications.</p>
+  <p>Data: <a href="https://data.cityofnewyork.us/City-Government/Jobs-NYC-Postings/kpav-sd4t/about_data" target="_blank" rel="noopener">Jobs NYC Postings</a>. It covers City of New York government jobs only. STEM here means the Technology, Data &amp; Innovation and the Engineering, Architecture, &amp; Planning categories. Skills are found by keyword search, which can miss skills or count passing mentions. Health science and other STEM fields are not included. The job data file is dated December 4, 2026.</p>
+  <p>By Tooba Khan, Samia Akther, Nitasha Khan and Yishan Wu. Data Science track, Accessible Education theme.</p>
+</section>
+</main>
+<footer><div class="wrap">Skills Bridge is a student project. It is not affiliated with the City of New York or an official CUNY service. <button class="btn alt small" data-go="top">Back to top</button></div></footer>
+<script>
+const D={"skills": [{"name": "Excel", "all": 102, "early": 10, "pairs": [["AutoCAD", 40], ["Project scheduling", 17], ["GIS", 14]]}, {"name": "AutoCAD", "all": 89, "early": 9, "pairs": [["Excel", 40], ["Project scheduling", 24], ["GIS", 18]]}, {"name": "SQL", "all": 50, "early": 2, "pairs": [["Python", 22], ["Cloud", 19], ["Power BI", 13]]}, {"name": "GIS", "all": 50, "early": 5, "pairs": [["AutoCAD", 18], ["Excel", 14], ["SQL", 10]]}, {"name": "Project scheduling", "all": 45, "early": 3, "pairs": [["AutoCAD", 24], ["Excel", 17], ["GIS", 3]]}, {"name": "Cloud", "all": 35, "early": 3, "pairs": [["SQL", 19], ["Python", 12], ["Power BI", 10]]}, {"name": "Python", "all": 28, "early": 2, "pairs": [["SQL", 22], ["Cloud", 12], ["Power BI", 9]]}, {"name": "Cybersecurity", "all": 23, "early": 1, "pairs": [["Cloud", 9], ["SQL", 6], ["Networking", 5]]}, {"name": "Power BI", "all": 18, "early": 3, "pairs": [["SQL", 13], ["Cloud", 10], ["Python", 9]]}], "roles": [["Assistant Civil Engineer", 48, 31, 66330, 81991], ["Construction Project Manager", 39, 34, 78740, 97206], ["Associate Project Manager", 30, 24, 86749, 99761], ["Community Coordinator", 27, 19, 63934, 83055], ["City Planner", 26, 22, 75777, 111552], ["Civil Engineer", 16, 16, 93614, 113256], ["College Aide (All City Depts)", 16, 11, null, null], ["Administrative Project Manager", 14, 14, 62407, 138339]], "jobs": [[766449, "Environmental Engineering Intern", "Dept Of Environment Protection", "Entry-Level", "Annual", 59747.0, 72352.0, []], [773534, "Assistant Project Manager", "Dept Of Environment Protection", "Entry-Level", "Annual", 59888.0, 68871.0, ["Excel"]], [783454, "Junior Engineer (Design)", "Dept Of Design & Construction", "Entry-Level", "Annual", 59747.0, 68709.0, ["AutoCAD", "Project scheduling"]], [786351, "College Aide (Graduate)", "Dept Of Design & Construction", "Student", "Hourly", 17.5, 21.9, []], [786359, "College Aide (Graduate)", "Dept Of Design & Construction", "Student", "Hourly", 17.5, 21.9, []], [786864, "Analyst, Procurement Operations", "Mayors Office Of Contract Svcs", "Entry-Level", "Annual", 55000.0, 57000.0, []], [787319, "Project Manager", "Dept Of Design & Construction", "Entry-Level", "Annual", 66330.0, 81991.0, []], [795949, "P/T College Aide, Level II", "Police Department", "Entry-Level", "Hourly", 19.14, 24.08, ["Excel"]], [804471, "Design Engineer (GI)", "Dept Of Design & Construction", "Entry-Level", "Annual", 66330.0, 76279.0, ["AutoCAD", "Revit"]], [804959, "College Aide", "Dept Of Design & Construction", "Student", "Hourly", 19.14, 22.43, []], [805043, "College Aide", "Dept Of Design & Construction", "Student", "Hourly", 19.14, 22.43, []], [805060, "College Aide (Executive)", "Dept Of Design & Construction", "Student", "Hourly", 17.5, 21.9, ["Excel"]], [805261, "College Aide (CS)", "Dept Of Design & Construction", "Student", "Hourly", 17.5, 21.9, ["Excel", "AutoCAD", "Power BI", "SharePoint"]], [805266, "College Aide (Design)", "Dept Of Design & Construction", "Student", "Hourly", 17.5, 20.3, ["Excel", "AutoCAD", "GIS", "SharePoint"]], [805280, "College Aide (PM)", "Dept Of Design & Construction", "Student", "Hourly", 17.5, 20.3, ["Excel", "AutoCAD", "GIS", "Project scheduling", "Power BI"]], [806025, "Air Permitting Engineering Intern", "Dept Of Environment Protection", "Entry-Level", "Annual", 59747.0, 72352.0, []], [806228, "College Aide (CM)", "Dept Of Design & Construction", "Student", "Hourly", 17.5, 20.3, ["Excel", "AutoCAD", "GIS"]], [806307, "Assistant Environmental Engineer/Technical Review", "Dept Of Environment Protection", "Entry-Level", "Annual", 66330.0, 99528.0, []], [806590, "College Aide", "Dept Of Design & Construction", "Student", "Hourly", 17.5, 20.3, []], [806754, "IT Community Technician", "Department Of Probation", "Entry-Level", "Annual", 44545.0, 74134.0, []], [807294, "Help Desk Technician (College Aide II)", "Dept Of Health/Mental Hygiene", "Student", "Hourly", 19.14, 24.08, []], [807371, "College Aide (CR)", "Dept Of Design & Construction", "Student", "Hourly", 17.5, 21.9, ["Excel", "AutoCAD", "GIS", "SharePoint"]], [807792, "Junior Engineer (Design)", "Dept Of Design & Construction", "Entry-Level", "Annual", 59747.0, 68709.0, ["AutoCAD", "Project scheduling"]], [807874, "Instrumentation Specialist", "Dept Of Environment Protection", "Entry-Level", "Annual", 62335.0, 64621.0, []], [808123, "College Aide", "Department Of Investigation", "Entry-Level", "Hourly", 17.5, 21.9, ["Excel", "Cybersecurity", "Networking"]], [810144, "Civil Engineer Intern - SIF", "Department Of Transportation", "Entry-Level", "Annual", 59747.0, 72352.0, ["AutoCAD", "GIS"]], [810216, "Junior Data Analytics & Automation Specialist", "Dept Of Design & Construction", "Entry-Level", "Annual", 62868.0, 72298.0, ["SQL", "Python", "Cloud", "Power BI", "Tableau"]], [811882, "Certified IT Administrator (LAN/WAN)", "Nyc Employees Retirement Sys", "Entry-Level", "Annual", 95233.0, 129375.0, ["Cloud", "SharePoint", "Networking"]], [811934, "Stormwater Inspector", "Dept Of Environment Protection", "Entry-Level", "Annual", 66330.0, 76279.0, []], [812893, "Concrete Enforcement Engineering Intern", "Department Of Buildings", "Student", "Hourly", 17.5, 18.0, []], [813085, "Analyst Applications Development", "Office Of Management & Budget", "Entry-Level", "Annual", 60764.0, 86995.0, ["Excel", "SQL", "Python", "Cloud", "R", "SharePoint"]]]};
+const R={"Excel":["LearnFree: Excel Foundations","https://www.learnfree.org/series/excel-foundations","Free"],
+"AutoCAD":["Autodesk Education (software)","https://www.autodesk.com/education/students","Free for eligible students, learning use"],
+"SQL":["Kaggle: Intro to SQL","https://www.kaggle.com/learn/intro-to-sql","Free"],
+"GIS":["Esri online courses","https://www.esri.com/training/mooc","Free, runs on set dates"],
+"Project scheduling":["OpenLearn: Project Management 101","https://www.open.edu/openlearncreate/course/view.php?id=17558","Free. General project management, not scheduling software"],
+"Cloud":["AWS Skill Builder","https://aws.amazon.com/training/digital/","Free courses available, some features paid"],
+"Python":["Kaggle: Python","https://www.kaggle.com/learn/python","Free"],
+"Power BI":["Microsoft Learn: get started","https://learn.microsoft.com/en-us/training/paths/get-started-power-bi/","Free training"],
+"Cybersecurity":["Cisco: Introduction to Cybersecurity","https://www.cisco.com/site/us/en/learn/training-certifications/training/netacad/index.html","Free course"]};
+const $=s=>document.querySelector(s), el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
+const link=r=>{const a=el("a",null,r[0]);a.href=r[1];a.target="_blank";a.rel="noopener";return a};
+const nav=$("#nav"),menu=$("#menu"),setMenu=o=>{nav.hidden=!o;menu.setAttribute("aria-expanded",o);menu.textContent=o?"✕":"☰"};
+menu.onclick=()=>setMenu(nav.hidden);
+addEventListener("keydown",e=>{if(e.key==="Escape")setMenu(false)});
+document.querySelectorAll("[data-go]").forEach(b=>b.onclick=()=>{setMenu(false);const t=b.dataset.go;t==="top"?scrollTo({top:0}):document.getElementById(t).scrollIntoView()});
+let mode="all",open="";
+function bars(){const box=$("#bars");box.textContent="";const list=[...D.skills].sort((a,b)=>b[mode]-a[mode]),max=list[0][mode];
+ list.forEach(s=>{const w=el("div","skill"),b=el("button"),t=el("span","track"),f=el("span","fill");f.style.width=s[mode]/max*100+"%";t.append(f);b.append(el("span",null,s.name),t,el("span","num",s[mode]));b.setAttribute("aria-expanded",open===s.name);b.dataset.n=s.name;
+  b.onclick=()=>{open=open===s.name?"":s.name;bars();box.querySelector('[data-n="'+s.name+'"]').focus({preventScroll:true})};w.append(b);
+  if(open===s.name){const m=el("div","more");m.append(el("div",null,"Often listed with (all STEM jobs): "+s.pairs.map(p=>p[0]+" ("+p[1]+")").join(", ")));const l=el("div",null,"Learn: ");R[s.name]?l.append(link(R[s.name])," · "+R[s.name][2]):l.append("No resource added yet.");m.append(l);
+   const j=el("button","btn small","Show entry-level jobs mentioning "+s.name);j.style.marginTop="10px";j.onclick=()=>{$("#sk").value=s.name;$("#q").value="";$("#lv").value="";jobs();$("#early").scrollIntoView()};m.append(j);w.append(m)}
+  box.append(w)})}
+document.querySelectorAll("[data-mode]").forEach(c=>c.onclick=()=>{mode=c.dataset.mode;document.querySelectorAll("[data-mode]").forEach(x=>x.setAttribute("aria-pressed",x===c));bars()});
+const usd=n=>"$"+n.toLocaleString("en-US",{maximumFractionDigits:2});
+D.roles.forEach(r=>{const tr=el("tr");[r[0],r[1],r[3]?usd(r[3])+" to "+usd(r[4]):"No annual pay listed"].forEach(v=>tr.append(el("td",null,v)));$("#rt").append(tr)});
+D.skills.forEach(s=>$("#sk").append(el("option",null,s.name)));
+let showAll=false;
+function jobs(){const q=$("#q").value.trim().toLowerCase(),lv=$("#lv").value,sk=$("#sk").value;
+ const m=D.jobs.filter(j=>(j[1]+" "+j[2]).toLowerCase().includes(q)&&(!lv||j[3]===lv)&&(!sk||j[7].includes(sk)));
+ const box=$("#jobs");box.textContent="";(showAll?m:m.slice(0,6)).forEach(j=>{const c=el("div","card");c.append(el("h3",null,j[1]),el("p",null,j[2]),el("p",null,j[3]+" · "+usd(j[5])+" to "+usd(j[6])+" "+j[4].toLowerCase()),el("p",null,"Job ID "+j[0]+(j[7].length?" · Mentions "+j[7].join(", "):"")));box.append(c)});
+ $("#count").textContent=m.length?m.length+" matching jobs":"No jobs match. Try another search or skill.";
+ const a=$("#all");a.hidden=m.length<=6;a.textContent=showAll?"Show fewer":"Show all "+m.length}
+$("#q").oninput=$("#lv").onchange=$("#sk").onchange=jobs;$("#all").onclick=()=>{showAll=!showAll;jobs()};
+Object.entries(R).forEach(([k,r])=>{const c=el("div","card");c.append(el("h3",null,k),link(r),el("p",null,r[2]));$("#res").append(c)});
+bars();jobs();
+</script>
